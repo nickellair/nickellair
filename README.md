@@ -7,7 +7,7 @@
 <p align="center">
  <a href="https://nickellair.com"><img src="https://img.shields.io/badge/Website-FFD21E?style=for-the-badge&logo=astro&logoColor=#BC52EE"  alt="Website"></a>
   <a href="https://github.com/nickellair"><img src="https://img.shields.io/badge/GitHub-nickellair-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://huggingface.co/Mitnick0G"><img src="https://img.shields.io/badge/Hugging%20Face-Mitnick0G-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="https://huggingface.co/nickellair"><img src="https://img.shields.io/badge/Hugging%20Face-nickellair-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
 </p>
 
 ## About Me
