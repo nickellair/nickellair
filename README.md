@@ -25,7 +25,7 @@
 Agents, harnesses, evals and the applications around them.
 
 - **[Airlock](https://github.com/nickellair/Airlock)**: a local-first ordering platform with a built-in lab for testing local LLMs on tool calling, grounded answers and tenant isolation.
-- **[hybrid-search-RAG](https://github.com/nickellair/hybrid-search-RAG)**: compares sparse, dense, keyword and hybrid retrieval on an eval set to see which works best where.
+- **[Hybrid_Search_RAG](https://github.com/nickellair/Hybrid_Search_RAG)**: compares sparse, dense, keyword and hybrid retrieval on an eval set to see which works best where.
 
 ### Model development
 
@@ -38,8 +38,8 @@ Modelling, training and fine-tuning.
 Full-stack web and mobile applications and the distributed systems behind them.
 
 - **[Airlock](https://github.com/nickellair/Airlock)**: NestJS API, Next.js admin panel and Expo mobile app in one monorepo.
-- **[React_Native_CommerceApp](https://github.com/nickellair/React_Native_CommerceApp)**: a mobile store with product browsing, details and a cart.
-- **[ReactNative_Match_Scheduler](https://github.com/nickellair/ReactNative_Match_Scheduler)**: a mobile app for scheduling matches.
+- **[React_Native_E-Commerce](https://github.com/nickellair/React_Native_E-Commerce)**: a mobile store with product browsing, details and a cart.
+- **[React_Native_Match-Scheduler](https://github.com/nickellair/React_Native_Match-Scheduler)**: a mobile app for scheduling matches.
 
 ---
 
